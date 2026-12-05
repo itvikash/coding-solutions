@@ -29,7 +29,7 @@ Explanation: All of the nodes are connected to each other. So, there's only one 
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T14:38:57.925Z  
+**Submitted:** 2026-12-05T14:39:37.523Z  
 
 ```cpp
 class Solution {
